@@ -1,0 +1,260 @@
+[
+  {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "tools": [
+        {
+          "name": "compare_print_quotes",
+          "inputSchema": {
+            "required": [
+              "requirements",
+              "first",
+              "second"
+            ],
+            "properties": {
+              "requirements": {},
+              "first": {},
+              "second": {}
+            }
+          },
+          "annotations": {
+            "readOnlyHint": true
+          }
+        },
+        {
+          "name": "prepare_shop_review",
+          "inputSchema": {
+            "required": [
+              "item",
+              "quantity"
+            ],
+            "properties": {
+              "item": {},
+              "quantity": {},
+              "currency": {},
+              "shop": {},
+              "details": {},
+              "destination": {},
+              "neededBy": {}
+            }
+          },
+          "annotations": {
+            "readOnlyHint": true
+          }
+        },
+        {
+          "name": "get_quote_review",
+          "inputSchema": {
+            "required": [
+              "readOnlyUrl"
+            ],
+            "properties": {
+              "readOnlyUrl": {}
+            }
+          },
+          "annotations": {
+            "readOnlyHint": true
+          }
+        },
+        {
+          "name": "check_merch_order",
+          "inputSchema": {
+            "required": [
+              "item",
+              "quantity"
+            ],
+            "properties": {
+              "mode": {},
+              "item": {},
+              "quantity": {},
+              "currency": {},
+              "shop": {},
+              "details": {},
+              "destination": {},
+              "neededBy": {},
+              "budgetCents": {},
+              "shareBudget": {},
+              "includeTax": {},
+              "quoteText": {},
+              "quotedQuantity": {},
+              "unitCents": {},
+              "setupCents": {},
+              "shippingCents": {},
+              "otherCents": {},
+              "taxCents": {},
+              "tolerancePercent": {},
+              "shipDate": {},
+              "deliveryDate": {},
+              "deliveryConfirmed": {},
+              "termsConfirmed": {}
+            }
+          },
+          "annotations": {
+            "readOnlyHint": true
+          }
+        },
+        {
+          "name": "find_print_shops",
+          "inputSchema": {
+            "required": [],
+            "properties": {
+              "query": {},
+              "country": {},
+              "product": {},
+              "listedOnly": {},
+              "limit": {},
+              "offset": {}
+            }
+          },
+          "annotations": {
+            "readOnlyHint": true
+          }
+        },
+        {
+          "name": "list_products",
+          "inputSchema": {
+            "required": [],
+            "properties": {}
+          },
+          "annotations": {
+            "readOnlyHint": true
+          }
+        },
+        {
+          "name": "create_quote",
+          "inputSchema": {
+            "required": [
+              "items",
+              "zip"
+            ],
+            "properties": {
+              "items": {},
+              "zip": {},
+              "needBy": {},
+              "artwork": {},
+              "idempotencyKey": {}
+            }
+          },
+          "annotations": {
+            "readOnlyHint": false
+          }
+        },
+        {
+          "name": "create_order",
+          "inputSchema": {
+            "required": [
+              "quoteId"
+            ],
+            "properties": {
+              "quoteId": {},
+              "email": {},
+              "idempotencyKey": {}
+            }
+          },
+          "annotations": {
+            "readOnlyHint": false
+          }
+        },
+        {
+          "name": "get_order",
+          "inputSchema": {
+            "required": [
+              "orderId"
+            ],
+            "properties": {
+              "orderId": {}
+            }
+          },
+          "annotations": {
+            "readOnlyHint": true
+          }
+        },
+        {
+          "name": "create_size_link",
+          "inputSchema": {
+            "required": [
+              "sku",
+              "color"
+            ],
+            "properties": {
+              "sku": {},
+              "color": {}
+            }
+          },
+          "annotations": {
+            "readOnlyHint": false
+          }
+        },
+        {
+          "name": "get_size_results",
+          "inputSchema": {
+            "required": [
+              "id",
+              "token"
+            ],
+            "properties": {
+              "id": {},
+              "token": {}
+            }
+          },
+          "annotations": {
+            "readOnlyHint": true
+          }
+        },
+        {
+          "name": "optimize_order",
+          "inputSchema": {
+            "required": [
+              "items",
+              "zip"
+            ],
+            "properties": {
+              "zip": {},
+              "needBy": {},
+              "items": {},
+              "budgetCents": {}
+            }
+          },
+          "annotations": {
+            "readOnlyHint": true
+          }
+        },
+        {
+          "name": "check_availability",
+          "inputSchema": {
+            "required": [
+              "sku"
+            ],
+            "properties": {
+              "sku": {}
+            }
+          },
+          "annotations": {
+            "readOnlyHint": true
+          }
+        },
+        {
+          "name": "create_proof",
+          "inputSchema": {
+            "required": [
+              "items",
+              "zip"
+            ],
+            "properties": {
+              "items": {},
+              "zip": {},
+              "needBy": {},
+              "artwork": {},
+              "idempotencyKey": {},
+              "logoUrl": {}
+            }
+          },
+          "annotations": {
+            "readOnlyHint": false
+          }
+        }
+      ]
+    }
+  }
+]
